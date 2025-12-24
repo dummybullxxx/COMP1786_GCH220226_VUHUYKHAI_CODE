@@ -1,0 +1,17 @@
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+    </style>
+
+    <style name="CalcButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:backgroundTint">#E0E0E0</item> </style>
+
+    <style name="CalcButtonOperator" parent="CalcButton">
+        <item name="android:backgroundTint">#FF9800</item> <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>
